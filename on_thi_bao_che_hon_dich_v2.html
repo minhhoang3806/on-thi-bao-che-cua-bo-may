@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn thi Bào chế – Kỹ thuật bào chế hỗn dịch thuốc</title>
+<meta name="claude:search" content="Bài trắc nghiệm ôn thi môn Bào chế về kỹ thuật bào chế hỗn dịch thuốc, 44 câu gồm trắc nghiệm một hoặc nhiều đáp án, đúng/sai, sắp xếp và điền khuyết. Có thể đảo thứ tự câu hỏi và đáp án mỗi lần làm, xem đáp án ngay và ôn lại câu sai. Giao diện sáng/tối, dùng được trên điện thoại.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f6;--card:#fff;--ink:#12302b;--mute:#58716c;--line:#d3e0dd;--acc:#0e7c6b;--accb:#e3f3ef;--ok:#157a43;--okb:#dff4e7;--bad:#b3261e;--badb:#fbe4e2;--sel:#fff3d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b19;--card:#172724;--ink:#e4efec;--mute:#92aaa5;--line:#2c433f;--acc:#4cc2ab;--accb:#193630;--ok:#6fd59a;--okb:#16352437;--bad:#ff8c84;--badb:#3d1c1a;--sel:#3b3216;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1b19;--card:#172724;--ink:#e4efec;--mute:#92aaa5;--line:#2c433f;--acc:#4cc2ab;--accb:#193630;--ok:#6fd59a;--okb:#163524;--bad:#ff8c84;--badb:#3d1c1a;--sel:#3b3216;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#172724;--okb:#163524}}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100%}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;line-height:1.25;margin:8px 0 6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:600}
+:root[data-theme="dark"] .btn{color:#06201b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#06201b}}
+.btn.ghost{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+label.tg{display:flex;gap:10px;align-items:center;padding:10px 0;cursor:pointer;border-top:1px solid var(--line)}
+label.tg input{width:20px;height:20px;accent-color:var(--acc)}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .25s}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:.85rem;gap:8px;flex-wrap:wrap}
+.q{font-size:1.1rem;font-weight:600;margin:18px 0 16px;white-space:pre-wrap}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 10px;align-items:flex-start}
+.opt:hover:not([disabled]){border-color:var(--acc)}
+.opt b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accb);color:var(--acc);display:grid;place-items:center;font-size:.8rem}
+.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.bad{border-color:var(--bad);background:var(--badb)}
+.opt.pick{border-color:var(--acc);background:var(--sel)}
+.opt[disabled]{cursor:default}
+.tfrow{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+.tfrow p{margin:0 0 10px}.tfrow .g{display:flex;gap:8px}
+.tfrow .g button{flex:1;border:1.5px solid var(--line);background:var(--card);border-radius:8px;padding:8px;font-weight:600}
+.tfrow .g button.pick{border-color:var(--acc);background:var(--sel)}
+.tfrow.ok{border-color:var(--ok);background:var(--okb)}.tfrow.bad{border-color:var(--bad);background:var(--badb)}
+.fill{line-height:2.4}
+.fill input{font:inherit;color:var(--ink);background:var(--card);border:0;border-bottom:2px solid var(--acc);padding:2px 6px;min-width:110px;max-width:100%;border-radius:4px 4px 0 0}
+.fill input.ok{border-color:var(--ok);background:var(--okb)}.fill input.bad{border-color:var(--bad);background:var(--badb)}
+.fb{margin-top:16px;padding:12px 14px;border-radius:10px;font-weight:500}
+.fb.ok{background:var(--okb);color:var(--ok)}.fb.bad{background:var(--badb);color:var(--bad)}
+.fb span{display:block;color:var(--ink);font-weight:400;margin-top:4px}
+.seq{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.score{font-size:3rem;font-weight:700;color:var(--acc);margin:0;line-height:1.1}
+.rev{margin:16px 0 0;padding:0;list-style:none}.rev li{padding:10px 0;border-top:1px solid var(--line)}
+.rev small{color:var(--mute)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const DATA = [{"n":1,"t":"mc","q":"Với các dược chất rắn thân nước có thể dễ dàng điều chế hỗn dịch nước do:","o":["Các tiểu phân có lớp áo hydrat","Bề mặt tiểu phân ion hóa","Hấp phụ các ion trên bề mặt tiểu phân","Các tiểu phân có tích điện cùng dấu"],"a":[0]},{"n":2,"t":"mc","q":"Điều chế bột hoặc cốm pha hỗn dịch trong trường hợp","o":["Chất rắn quá sơ nước","Không có chất gây thấm thích hợp","Dược chất có mùi vị khó uống","Dược chất không bền trong chất dẫn"],"a":[3]},{"n":3,"t":"mc","q":"Phương pháp phân tán được áp dụng để bào chế hỗn dịch trong trường hợp","o":["Dược chất rắn không tan hoặc rất ít tan trong chất dẫn","Dược chất rắn hình thành khi có sự thay đổi dung môi","Dược chất rắn hình thành do phản ứng hóa học","Dược chất rắn không bền vững trong chất dẫn"],"a":[0]},{"n":4,"t":"mc","q":"Phương pháp ngưng kết được áp dụng để bào chế hỗn dịch thuốc trong trường hợp:","o":["Dược chất rắn không tan hoặc rất ít tan trong chất dẫn","Dược chất rắn được hình thành khi có sự thay đổi dung môi hoặc do phản ứng hóa học","Dược chất rắn không bền trong chất dẫn","Dược chất không bền trong không khí"],"a":[1]},{"n":5,"t":"tf","q":"Hỗn dịch có các đặc điểm như sau là đúng hay sai","o":["Hỗn dịch thô được gọi là hệ phân tán dị thể","Hỗn dịch mịn là những hệ phân tán vi dị thể","Dược chất được đưa vào dạng thuốc hỗn dịch bền vững hơn so với các dạng thuốc khác","Lotio chỉ là thuốc hỗn dịch dùng ngoài"],"a":[true,true,true,true]},{"n":6,"t":"mc","q":"Khi bào chế hỗn dịch thuốc bằng phương pháp phân tán thì giai đoạn quan trọng nhất là:","o":["Nghiền khô","Nghiền ướt","Phân tán khối bột mịn nhão của dược chất vào chất dẫn","Đóng gói"],"a":[1]},{"n":7,"t":"mc","q":"Khi bào chế hỗn dịch, trong giai đoạn nghiền ướt, lượng chất dẫn cần dùng là:","o":["Tương đương lượng bột dược chất","Bằng 1/2 so với lượng bột dược chất","Bằng 2 lần lượng bột dược chất","Bằng 3 lần lượng bột dược chất"],"a":[1]},{"n":8,"t":"mc","q":"Trong trường hợp dược chất rắn không hòa tan trong chất dẫn của thuốc nhưng dễ tan trong các dung môi trơ khác thì có thể điều chế dạng thuốc hỗn dịch bằng phương pháp","o":["Phân tán","Ngưng kết","Điều chế thành bột cốm để pha hỗn dịch","Có thể dùng nhiều phương pháp"],"a":[1]},{"n":9,"t":"mc","q":"Trong trường hợp dược chất không tan hoặc rất ít tan trong chất dẫn thì có thể điều chế dạng thuốc hỗn dịch bằng phương pháp:","o":["Phân tán","Ngưng kết","Điều chế thành bột cốm để pha hỗn dịch","Có thể dùng nhiều phương pháp"],"a":[0]},{"n":10,"t":"mc","q":"Trong trường hợp dược chất không bền trong chất dẫn thì có thể điều chế dạng thuốc hỗn dịch bằng phương pháp:","o":["Phân tán","Ngưng kết","Điều chế thành bột cốm để pha hỗn dịch","Có thể dùng nhiều phương pháp"],"a":[2]},{"n":11,"t":"mc","q":"Cho công thức hỗn dịch sau:\nLong não – 0,2g\nNước cất vđ – 100ml\nPhương pháp bào chế phù hợp nhất với công thức trên là:","o":["Phương pháp phân tán","Phương pháp ngưng kết","Phương pháp bào chế thành bột, cốm để pha hỗn dịch","Có thể dùng nhiều phương pháp"],"a":[1]},{"n":12,"t":"mc","q":"Cho công thức hỗn dịch sau:\nDung dịch natri bromide 6% – 200ml\nCồn convallaria – 8g\nCồn Valerian – 8g\nPhương pháp bào chế phù hợp nhất với công thức trên là:","o":["Phương pháp phân tán","Phương pháp ngưng kết","Phương pháp bào chế thành bột, cốm để pha hỗn dịch","Có thể dùng nhiều phương pháp"],"a":[1]},{"n":13,"t":"mc","q":"Cho công thức hỗn dịch sau:\nBenzonaphtol – 0,2g\nCồn kép opi-benzoic – 15g\nSiro đơn – 30g\nNước cất vđ – 100ml\nPhương pháp bào chế phù hợp nhất với công thức trên là:","o":["Phương pháp phân tán","Phương pháp ngưng kết","Phương pháp bào chế thành bột, cốm để pha hỗn dịch","Phối hợp cả phương pháp phân tán và phương pháp ngưng kết"],"a":[1]},{"n":14,"t":"mc","q":"Hỗn dịch đạt chất lượng tốt nếu sau 24h lớp cặn chiếm không quá:","o":["80% thể tích so với thể tích biểu kiến của chất rắn có trong lượng hỗn dịch đem xác định","85% thể tích so với thể tích biểu kiến của chất rắn có trong lượng hỗn dịch đem xác định","90% thể tích so với thể tích biểu kiến của chất rắn có trong lượng hỗn dịch đem xác định","95% thể tích so với thể tích biểu kiến của chất rắn có trong lượng hỗn dịch đem xác định"],"a":[1]},{"n":15,"t":"mc","q":"Kích thước tiểu phân được chất rắn phân tán trong hỗn dịch thô là","o":["1-10µm","10-50 µm","10-100 µm","50-100 µm"],"a":[2]},{"n":16,"t":"mc","q":"Kích thước tiểu phân dược chất rắn phân tán trong hỗn dịch mịn là","o":["<1 µm","0,1 -1 µm","1- 10 µm","1-50 µm"],"a":[1]},{"n":17,"t":"mm","q":"Trạng thái thường thấy của hỗn dịch thô là:","o":["Tách lớp và đóng cặn ở đáy chai","Chất lỏng đục","Chất lỏng trong suốt","Váng trên mặt hỗn dịch"],"a":[0,1]},{"n":18,"t":"mc","q":"Đường dùng phù hợp của hỗn dịch thuốc tiêm là","o":["Tiêm dưới da","Tiêm tĩnh mạch","Tiêm tủy sống","Tiêm tĩnh mạch và tiêm tủy sống"],"a":[0]},{"n":19,"t":"mc","q":"Không được dùng hỗn dịch thuốc với đường dùng:","o":["Uống","Tiêm dưới da","Tiêm bắp","Tiêm tĩnh mạch"],"a":[3]},{"n":20,"t":"mc","q":"Hỗn dịch có độ nhớt cao nhất là:","o":["Hỗn dịch nước","Hỗn dịch dầu","Hỗn dịch ethanol","Bằng nhau"],"a":[1]},{"n":21,"t":"mc","q":"Tiểu phân phân tán của hỗn dịch so với tiểu phân phân tán trong dung dịch keo và nhũ tương thường là:","o":["Lớn hơn","Nhỏ hơn","Bằng nhau","Có thể lớn hơn hoặc nhỏ hơn"],"a":[0]},{"n":22,"t":"mc","q":"Để làm tăng độ ổn định của hỗn dịch, cần tác động bằng cách","o":["Tăng độ nhớt của môi trường phân tán","Giảm kích thước tiểu phân phân tán","Áp dụng biện pháp tăng độ nhớt của môi trường phân tán đồng thời giảm kích thước của tiểu phân phân tán.","Sử dụng vật liệu chứa phù hợp"],"a":[2]},{"n":23,"t":"fill","q":"Hỗn dịch thuốc là các thuốc lỏng để uống, tiêm, dùng ngoài chứa các dược chất rắn không tan dưới dạng các hạt rất nhỏ ( đường kính > ___ micromet) được phân tán đồng đều trong chất lỏng là môi trường ___","a":["0,1","phân tán"]},{"n":24,"t":"mc","q":"Hợp chất nào sau đây sơ nước ?","o":["Sulfamid","Bismutnitrat kiềm","Salol","ZnO"],"a":[2]},{"n":25,"t":"mc","q":"Đâu không phải là ưu điểm của hỗn dịch ?","o":["Hạn chế được mùi vị khó uống","Làm cho dược chất có tác dụng chậm hơn nhưng bền hơn","Chế được các dược chất không tan dưới dạng lỏng","Đảm bảo liều lượng chính xác của dược chất"],"a":[3]},{"n":26,"t":"mc","q":"Hỗn dịch phải đảm bảo phân tán đều dược chất sau khi lắc trong khoảng bao nhiêu phút ?","o":["1-2 phút","2-3 phút","3-4 phút","4-5 phút"],"a":[0]},{"n":27,"t":"mc","q":"Trong trường hợp nào, sử dụng chất keo thân nước hoặc chất rắn thân nước ở dạng hạt nhỏ làm chất gây thấm ?","o":["Dạng hỗn dịch uống","Dạng hỗn dịch tiêm","Dạng hỗn dịch dùng ngoài","Sử dụng được cho tất cả các trường hợp bào chế hỗn dịch"],"a":[0]},{"n":28,"t":"mc","q":"Yếu tố nào không ảnh hưởng trực tiếp đến độ ổn định của hỗn dịch ?","o":["Hiệu số tỷ trọng giữa dược chất phân tán và môi trường phân tán","Kích thước tiểu phân phân tán","Độ nhớt của chất dẫn","Hiệu số về nồng độ giữa dược chất phân tán và môi trường phân tán"],"a":[3]},{"n":29,"t":"mc","q":"Phương pháp phân tán áp dụng để bào chế hỗn dịch trong trường hợp nào ?","o":["Dược chất rắn thực tế không tan trong môi trường phân tán lỏng","Dược chất rắn ít tan nhưng khối lượng dung môi không đủ để tạo thành dung dịch","Có sự kết tủa do thay đổi dung môi","Có sự kết tủa do phối hợp các dung dịch chứa các chất có phản ứng hóa học với nhau"],"a":[0]},{"n":30,"t":"ord","q":"Sắp xếp các bước bào chế hỗn dịch Bactrim ?","o":["Cân sulfamethoxazol và trimethoprim, nghiền mịn, trộn thành bột kép","Ngâm NaCMC trong khoảng 10ml nước cho trương nở, thêm tween 80 trộn đều","Cho hợp dịch NaCMC và Tween vào cối có bột kép, nghiền kĩ thành bột nhão","Hòa tan nipagin vào propylen glycol, hòa tan natri saccharin và acid citric vào nước, phối hợp hai dung dịch làm chất dẫn và kéo hỗn dịch vào chai","Thêm chất thơm"]},{"n":31,"t":"fill","q":"Khi xác định vận tốc lắng cặn của hỗn dịch, tiêu chuẩn hỗn dịch đạt chất lượng tốt, nếu sau 24 giờ ___ chiếm không quá ___ % thể tích so với thể tích biểu kiến của chất rắn trong lượng hỗn dịch đem xác định.","a":["lớp cặn","85"]},{"n":32,"t":"fill","q":"Hỗn dịch thô còn gọi là ___","a":["hỗn dịch phải lắc"]},{"n":33,"t":"mm","q":"Khâu quyết định độ mịn của hỗn dịch thu được là ?","o":["Nghiền khô","Rây","Nghiền ướt","Phân tán vào chất dẫn"],"a":[0,2]},{"n":34,"t":"fill","q":"Đặc điểm nổi bật nhất của dạng thuốc hỗn dịch là dạng thuốc có cấu trúc thuộc hệ phân tán ___ nên rất không vững bền về mặt ___","a":["dị thể","nhiệt động học"]},{"n":35,"t":"fill","q":"Hỗn dịch thô có các tiểu phân dược chất chịu tác dụng chủ yếu của ___ và thường ___","a":["trọng lực","lắng cặn"]},{"n":36,"t":"mc","q":"Không được bào chế dược chất thuộc nhóm nào dưới dạng hỗn dịch ?","o":["Kim loại","Chất độc","Acid","Base"],"a":[1]},{"n":37,"t":"fill","q":"Các tiểu phân chất rắn thân nước dễ dàng ___ vào nước và sẽ được bao phủ bởi một lớp ___","a":["thấm","hydrat"]},{"n":38,"t":"fill","q":"Khi phân tán trong môi trường lỏng phân cực mạnh, bề mặt của các tiểu phân rắn thân nước có thể ion hóa hoặc ___ các ion có trong môi trường lỏng để tạo ra xung quanh mình một lớp ___ có dấu xác định","a":["hấp phụ","điện tích"]},{"n":39,"t":"fill","q":"Bề mặt các tiểu phân sơ nước thường được bao phủ bởi một lớp ___ nên chúng có khuynh hướng ___","a":["không khí","vón cục, kết tụ"]},{"n":40,"t":"mc","q":"Để điều chế hỗn dịch thuốc uống, không dùng ?","o":["Polysorbat","Lecithin","Xà phòng kim loại","Cholesterol"],"a":[2]},{"n":41,"t":"mm","q":"Để bào chế hỗn dịch thuốc dùng ngoài, không dùng","o":["Xà phòng amin hữu cơ","Dẫn chất của amoni bậc 4","Span","Saponin"],"a":[0,3]},{"n":42,"t":"fill","q":"Khi bào chế hỗn dịch, nếu chất dẫn có độ nhớt thấp và dược chất là chất có tỷ trọng lớn, để đảm bảo thu được các tiểu phân dược chất rắn có kích thước tương đối ___, trong khâu phân tán dược chất vào chất dẫn nên kết hợp nghiền và ___","a":["nhỏ","lắng gạn"]},{"n":43,"t":"mc","q":"Khi bào chế hỗn dịch long não trong nước cất, tại sao nên sử dụng phương pháp ngưng kết.","o":["Thời gian bào chế nhanh hơn","Hỗn dịch mịn hơn","Hỗn dịch bền hơn","Tiết kiệm chi phí"],"a":[1]},{"n":44,"t":"fill","q":"Dược điển Việt Nam qui định phải đóng thuốc hỗn dịch vào chai có dung tích ___ thể tích của thuốc cần đựng","a":["lớn hơn"]}];
+const PIN = /^(Có thể|Sử dụng được cho tất cả|Bằng nhau|Như nhau|Tùy theo|Thay đổi theo)/i;
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/,(?=\d)/g, '.').replace(/[^a-z0-9. ]/g, ' ').replace(/\s+/g, ' ').trim();
+let S = { sq: true, sa: true, queue: [], i: 0, score: 0, wrong: [], done: false };
+
+function start(list) {
+  S.queue = S.sq ? shuf(list) : list.slice().sort((a, b) => a.n - b.n);
+  S.i = 0; S.score = 0; S.wrong = []; render();
+}
+function home() {
+  app.innerHTML = `<h1>Ôn thi Bào chế</h1><p class="sub">Kỹ thuật bào chế hỗn dịch thuốc · ${DATA.length} câu</p>
+  <div class="card"><label class="tg"><input type="checkbox" id="sq" ${S.sq ? 'checked' : ''}> Đảo thứ tự câu hỏi</label>
+  <label class="tg"><input type="checkbox" id="sa" ${S.sa ? 'checked' : ''}> Đảo thứ tự đáp án</label>
+  <div class="row"><button class="btn" id="go">Bắt đầu làm bài</button></div></div>`;
+  $('#sq').onchange = e => S.sq = e.target.checked;
+  $('#sa').onchange = e => S.sa = e.target.checked;
+  $('#go').onclick = () => start(DATA);
+}
+function render() {
+  if (S.i >= S.queue.length) return result();
+  const q = S.queue[S.i], pct = (S.i / S.queue.length) * 100;
+  app.innerHTML = `<div class="meta"><span>Câu ${S.i + 1}/${S.queue.length} · số gốc ${q.n}</span><span>Đúng ${S.score}</span></div>
+  <div class="bar"><i style="width:${pct}%"></i></div><div class="card"><div class="q">${q.t === 'fill' ? 'Điền vào chỗ trống' : esc(q.q)}</div><div id="body"></div><div id="fb"></div><div class="row" id="act"></div></div>`;
+  ({ mc, tf, ord, fill, mm })[q.t](q);
+  window.scrollTo(0, 0);
+}
+function finish(q, ok, detail) {
+  if (ok) S.score++; else S.wrong.push(q);
+  $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'bad'}">${ok ? 'Chính xác!' : 'Chưa đúng.'}${detail ? `<span>${detail}</span>` : ''}</div>`;
+  $('#act').innerHTML = `<button class="btn" id="nx">${S.i + 1 >= S.queue.length ? 'Xem kết quả' : 'Câu tiếp theo'}</button>`;
+  const nx = $('#nx'); nx.onclick = () => { S.i++; render(); }; nx.focus();
+}
+function mc(q) {
+  let idx = q.o.map((_, i) => i);
+  if (S.sa) { const pin = idx.filter(i => PIN.test(q.o[i])), free = idx.filter(i => !PIN.test(q.o[i])); idx = shuf(free).concat(pin); }
+  $('#body').innerHTML = idx.map((oi, k) => `<button class="opt" data-o="${oi}"><b>${'ABCDE'[k]}</b><span>${esc(q.o[oi])}</span></button>`).join('');
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    const pick = +b.dataset.o, right = q.a[0];
+    document.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.o === right) x.classList.add('ok'); });
+    if (pick !== right) b.classList.add('bad');
+    finish(q, pick === right, pick === right ? '' : 'Đáp án đúng: ' + esc(q.o[right]));
+  });
+}
+function tf(q) {
+  const ans = {}; let idx = q.o.map((_, i) => i); if (S.sa) idx = shuf(idx);
+  $('#body').innerHTML = idx.map(i => `<div class="tfrow" data-i="${i}"><p>${esc(q.o[i])}</p><div class="g"><button data-v="1">Đúng</button><button data-v="0">Sai</button></div></div>`).join('');
+  $('#act').innerHTML = '<button class="btn" id="ck" disabled>Kiểm tra</button>';
+  document.querySelectorAll('.tfrow button').forEach(b => b.onclick = () => {
+    const r = b.closest('.tfrow'); r.querySelectorAll('button').forEach(x => x.classList.remove('pick')); b.classList.add('pick');
+    ans[r.dataset.i] = b.dataset.v === '1'; $('#ck').disabled = Object.keys(ans).length < q.o.length;
+  });
+  $('#ck').onclick = () => {
+    let all = true;
+    document.querySelectorAll('.tfrow').forEach(r => { const ok = ans[r.dataset.i] === q.a[r.dataset.i]; r.classList.add(ok ? 'ok' : 'bad'); r.querySelectorAll('button').forEach(x => x.disabled = true); if (!ok) all = false; });
+    finish(q, all, all ? '' : 'Theo tài liệu, cả 4 ý đều ĐÚNG.');
+  };
+}
+function mm(q) {
+  let idx = q.o.map((_, i) => i); if (S.sa) idx = shuf(idx);
+  const sel = new Set();
+  $('#body').innerHTML = '<p class="sub">Chọn tất cả đáp án đúng (có ' + q.a.length + ' đáp án).</p>' + idx.map((oi, k) => `<button class="opt" data-o="${oi}"><b>${k + 1}</b><span>${esc(q.o[oi])}</span></button>`).join('');
+  $('#act').innerHTML = '<button class="btn" id="ck" disabled>Kiểm tra</button>';
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => { const i = +b.dataset.o; sel.has(i) ? sel.delete(i) : sel.add(i); b.classList.toggle('pick', sel.has(i)); $('#ck').disabled = !sel.size; });
+  $('#ck').onclick = () => {
+    document.querySelectorAll('.opt').forEach(b => { const i = +b.dataset.o; b.disabled = true; b.classList.remove('pick'); if (q.a.includes(i)) b.classList.add('ok'); else if (sel.has(i)) b.classList.add('bad'); });
+    const ok = sel.size === q.a.length && q.a.every(i => sel.has(i));
+    $('#act').innerHTML = '';
+    finish(q, ok, ok ? '' : 'Các đáp án đúng: ' + q.a.map(i => esc(q.o[i])).join('; '));
+  };
+}
+function ord(q) {
+  const seq = []; const idx = S.sa ? shuf(q.o.map((_, i) => i)) : q.o.map((_, i) => i);
+  $('#body').innerHTML = '<p class="sub">Chạm lần lượt các bước theo đúng thứ tự. Chạm lại để bỏ chọn.</p>' + idx.map(i => `<button class="opt" data-i="${i}"><b>·</b><span>${esc(q.o[i])}</span></button>`).join('');
+  $('#act').innerHTML = '<button class="btn" id="ck" disabled>Kiểm tra</button><button class="btn ghost" id="rs">Chọn lại</button>';
+  const paint = () => { document.querySelectorAll('.opt').forEach(b => { const p = seq.indexOf(+b.dataset.i); b.classList.toggle('pick', p >= 0); b.firstChild.textContent = p >= 0 ? p + 1 : '·'; }); $('#ck').disabled = seq.length < q.o.length; };
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => { const i = +b.dataset.i, p = seq.indexOf(i); if (p >= 0) seq.splice(p, 1); else seq.push(i); paint(); });
+  $('#rs').onclick = () => { seq.length = 0; paint(); };
+  $('#ck').onclick = () => {
+    const ok = seq.every((v, k) => v === k);
+    document.querySelectorAll('.opt').forEach(b => { b.disabled = true; b.firstChild.textContent = +b.dataset.i + 1; b.classList.remove('pick'); b.classList.add(seq[+b.dataset.i] === +b.dataset.i ? 'ok' : 'ok'); });
+    $('#body').innerHTML = '<p class="sub">Thứ tự đúng:</p>' + q.o.map((t, i) => `<div class="opt ok"><b>${i + 1}</b><span>${esc(t)}</span></div>`).join('');
+    $('#act').innerHTML = '';
+    finish(q, ok, '');
+  };
+}
+function fill(q) {
+  let k = 0; const parts = q.q.split('___');
+  $('#body').innerHTML = '<div class="fill">' + parts.map((t, i) => esc(t) + (i < parts.length - 1 ? `<input data-k="${k++}" autocomplete="off" aria-label="Chỗ trống ${i + 1}">` : '')).join('') + '</div>';
+  $('#act').innerHTML = '<button class="btn" id="ck">Kiểm tra</button>';
+  const ins = [...document.querySelectorAll('.fill input')]; ins[0].focus();
+  ins.forEach(x => x.onkeydown = e => { if (e.key === 'Enter') $('#ck').click(); });
+  $('#ck').onclick = () => {
+    let all = true;
+    ins.forEach((x, j) => {
+      const u = norm(x.value), a = q.a[j];
+      const ok = u && (u === norm(a) || (a.includes(', ') && a.split(', ').every(p => u.includes(norm(p)))));
+      x.classList.add(ok ? 'ok' : 'bad'); x.disabled = true; if (!ok) all = false;
+    });
+    finish(q, all, all ? '' : 'Đáp án: ' + q.a.map(esc).join(' · '));
+  };
+}
+function result() {
+  const n = S.queue.length, p = Math.round(S.score / n * 100);
+  app.innerHTML = `<h1>Kết quả</h1><div class="card"><p class="score">${S.score}/${n}</p><p class="sub">${p}% câu đúng</p>
+  ${S.wrong.length ? `<p><b>Các câu cần ôn lại (${S.wrong.length}):</b></p><ul class="rev">${S.wrong.map(q => `<li><small>Câu gốc ${q.n}</small><br>${esc(q.q.split('\n')[0])}</li>`).join('')}</ul>` : '<p>Bạn trả lời đúng toàn bộ.</p>'}
+  <div class="row">${S.wrong.length ? '<button class="btn" id="rw">Ôn lại câu sai</button>' : ''}<button class="btn ghost" id="again">Làm lại từ đầu</button></div></div>`;
+  if (S.wrong.length) $('#rw').onclick = () => start(S.wrong.slice());
+  $('#again').onclick = home;
+}
+home();
+</script>
+</body>
+</html>
